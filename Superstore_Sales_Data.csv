@@ -1,0 +1,6 @@
+Order ID,Order Date,Ship Mode,Customer ID,Customer Name,Segment,Country,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+ORD-10001,2021-01-09,Second Class,CUST-2001,Customer_31,Consumer,United States,West,Technology,Phones,439.02,2,0.1,67.89
+ORD-10002,2021-01-13,Standard Class,CUST-2034,Customer_12,Corporate,United States,East,Furniture,Chairs,150.90,1,0,22.64
+ORD-10003,2021-02-03,Same Day,CUST-2105,Customer_51,Home Office,United States,South,Office Supplies,Pens,21.44,5,0.05,7.19
+ORD-10004,2021-03-15,First Class,CUST-2177,Customer_93,Consumer,United States,Central,Technology,Computers,1023.65,3,0.15,281.99
+ORD-10005,2021-03-17,Second Class,CUST-2099,Customer_16,Corporate,United States,West,Furniture,Tables,320.99,2,0.2,54.23
